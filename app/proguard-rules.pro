@@ -1,0 +1,3 @@
+-keep class com.lishihan.lunahook.** { *; }
+-keepclassmembers class * { *; }
+-dontwarn de.robv.android.xposed.**
